@@ -1,6 +1,6 @@
 ---
 name: building-evidence
-description: Use when designing experiments, testing a hypothesis or causal claim, checking whether a result generalizes, resolving results that conflict with each other or with prior work, and before calling a result finished
+description: Use when proposing a question, an experiment or a remedy, designing experiments, testing a hypothesis or causal claim, checking whether a result generalizes, resolving results that conflict with each other or with prior work, and before calling a result finished
 user-invocable: false
 ---
 
@@ -13,6 +13,47 @@ Hypothesize boldly, verify carefully. A claim is strong when it meets four tests
 - controls exclude the obvious alternatives;
 - independent methods agree;
 - it predicts cases it has not seen.
+
+Before any of these, the question, the evidence and the remedy must each be non-trivial (Not trivial, below).
+
+## Not trivial
+
+A result the setup guarantees teaches nothing, however carefully it is measured. Trivial proposals are a common failure of
+agents, and the user should not have to catch them. Run these checks yourself before proposing a question or experiment,
+before presenting a result as evidence, and before proposing a remedy. When you propose, report the outcome in one line, e.g.
+"checked: two outcomes plausible, not predictable from the existing accuracy numbers, the remedy fails without the mechanism".
+
+**The question is not obvious by design.**
+- **Two outcomes are plausible, and each teaches something different.** If every outcome leads to the same conclusion, drop
+  the question.
+- **The setup does not decide the outcome.** Ask whether someone would predict the result from how the experiment is set up.
+  Models trained on the same data share the same errors; a larger model trained on the same data contains a smaller one.
+  Drop such a question, or redesign it so the outcome is open.
+- **Known results do not already give the answer.** Compute the prediction from numbers you already have before running
+  anything. A result that is a composition of known parts (e.g. probe accuracy times patch accuracy) is not new evidence.
+- **The distinction is well-posed.** A dichotomy whose answer depends on a normalization, basis or threshold choice ("misaligned
+  or too weak") is not a finding.
+
+**The evidence is not true by construction.**
+- **No circularity.** Evidence must not re-measure the outcome. A correlation between a component's attention to the answer and
+  the answer, or a gradient that reproduces the preference already known to track accuracy, shows nothing. The test needs an
+  outcome that was open, such as an intervention that does not use the answer.
+- **Know what an intervention carries.** Before patching or swapping a state, ask what that state already contains (the answer,
+  the identity of the item) and whether later layers can recompute it. A patch that carries the answer guarantees its effect,
+  and one whose content is the same in source and target guarantees no effect.
+- **Rule out a trivial equivalent.** Check whether an intervention is, for these stimuli, the same as a simple input change. A
+  remap of patch positions on images whose patches are mostly rotation-invariant is just rotating the image back.
+- **A "why" is answered by a mechanism.** The answer names a component whose ablation or insertion changes the behavior. A
+  restatement in another basis ("the weights do not align with the direction") only renames the observation.
+
+**The remedy works because the mechanism is right.**
+- **Mechanism-dependence.** Disable the mechanism, or aim the remedy at a matched but wrong component: the remedy must then
+  lose its effect. If it still works, it does not support the mechanism and is not a contribution of the paper.
+- **Beyond the standard fix.** Compare with the obvious fixes at matched cost: more training or fine-tuning on the task,
+  prompting, a larger model, steering with a direction computed from the labels. A remedy that only matches them is trivial.
+- **No access to the answer.** The remedy must not use the answer, the labels of the evaluation items, or anything computed
+  from them.
+- **It predicts where it helps.** The mechanism says which cases the remedy should fix and which it should not; check both.
 
 ## Designing experiments
 

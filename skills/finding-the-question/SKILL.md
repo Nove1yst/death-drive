@@ -41,7 +41,8 @@ into the origin, give it a quick novelty check (checking-novelty).
 Drop a question whose answer follows from how the experiment is set up. Models trained on the same data share the same errors;
 a larger model trained on the same data contains a smaller one. However carefully measured, such results teach nothing new.
 Before a direction goes into the origin, ask: would someone predict the outcome from the setup alone? If yes, drop it, or
-redesign it so that two outcomes are plausible and each would teach something.
+redesign it so that two outcomes are plausible and each would teach something. The full checks for questions, evidence and
+remedies are in building-evidence (Not trivial).
 
 ## The origin
 

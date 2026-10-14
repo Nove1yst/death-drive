@@ -17,6 +17,7 @@ the claim. A goal that hands over a question and the user's curiosity leaves roo
   weaker bet, however good.
 - **Revive the curiosity, not the frame.** A stalled project is revived for the question that made it worth starting. Its old
   claims and framing are hypotheses at most.
+- **Not obvious by design.** Drop a candidate whose outcome its setup already decides (building-evidence, Not trivial).
 - **The user chooses.** Present the candidates with a recommendation.
 
 ## Writing the goal
@@ -54,7 +55,8 @@ Give the agent the highest reasoning effort, its own session and its own workspa
 
 - **Read the record, not the activity.** Follow the story, the findings log and the reports at turning points (narrating-work).
 - **Judge with a fresh reader** (the-drive). When the work turns ordinary, say so and propose a reframe or a stop.
-- **Signs of drift:** the claim is the goal's own; interest checks name only gaps in defensibility; audits choose the
+- **Signs of drift:** proposals, evidence or remedies that fail the non-triviality checks (building-evidence, Not trivial);
+  the claim is the goal's own; interest checks name only gaps in defensibility; audits choose the
   experiments.
 - **Close finished sessions** (the-drive, "Close what you open"), and stop an agent when its project stops.
 - **The user decides** whether to continue, reframe or stop.

@@ -38,7 +38,8 @@ strongest evidence.
 5. **Claims and gaps.** List each claim of the arc with its evidence. Gaps become the next experiments. Claims the evidence does
    not support are narrowed. Evidence that is true by construction counts for nothing. One example is a correlation between a
    head's attention to the answer and the answer itself. Such evidence needs a test whose outcome was open, such as an
-   intervention that does not use the answer.
+   intervention that does not use the answer. A remedy in the arc must fail without the mechanism and beat the standard fix
+   (building-evidence, Not trivial).
 6. **The novelty check.** Check the claim with checking-novelty and update the novelty map. What prior results already show
    is narrowed out of the claim or reframed, and the story states what is new against them.
 7. **The interest test.** Test the story against the origin with judging-interest. If it is ordinary, look for the reframing

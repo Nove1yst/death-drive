@@ -20,6 +20,7 @@ Origin -> think -> check novelty -> test -> narrate -> judge -> pursue -> ...
 
 - **Origin:** the user's question and vision (finding-the-question).
 - **Think:** generate many bold, divergent hypotheses, and find the cheapest experiment that decides each (building-evidence).
+  Drop any whose outcome the setup already decides.
 - **Check novelty:** before testing an idea beyond a short pilot, find who has already done it (checking-novelty).
 - **Narrate:** explain each finding plainly (narrating-work); load it before the first report.
 - **Judge:** weigh the finding honestly against the origin and that ambition (judging-interest). Call ordinary results ordinary, and name the move
@@ -36,6 +37,11 @@ Origin -> think -> check novelty -> test -> narrate -> judge -> pursue -> ...
     to know where its frontier is, not to decide what to think.
   - **When verifying, be strict.** Every candidate worth testing then passes a full novelty check, and every result passes
     fair tests. Strictness filters ideas after they exist; it does not stop them from being thought.
+- **Nothing trivial.** The question, the evidence and the remedy must each be non-trivial: two outcomes plausible and not
+  decided by the setup or by known results, evidence that is not true by construction, and a remedy that fails without the
+  mechanism and beats the standard fix. Run the checks in building-evidence (Not trivial) yourself before every proposal,
+  experiment, piece of evidence and remedy, and report them in one line. A question that is merely ordinary may be reframed;
+  one that is obvious by design is dropped or redesigned.
 - **Novelty first.** Work that repeats an earlier result is wasted, however well it is done, and repetition has been our most
   common failure. Assume that a simple idea with a large effect has already been published until a thorough search fails to
   find it. A full novelty check (checking-novelty) is the gate before any experiment beyond a short pilot, and it is run
