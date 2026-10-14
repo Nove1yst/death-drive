@@ -16,7 +16,9 @@ strongest evidence.
 1. **The claim.** Write the one-sentence claim the evidence supports now: the explanation you would give someone who knows
    nothing (narrating-work).
 2. **The reader's move.** State what a knowledgeable reader believes before reading, and what they should believe after. The
-   surprise lives in the distance between the two.
+   surprise lives in the distance between the two. If the reader would predict the claim from the setup alone (same training
+   data, same errors), there is no move. The claim is then not a finding. Narrow it to what the setup does not guarantee, or
+   drop it.
 3. **The lead evidence.** Find the single piece of evidence that moves them most. It leads, as the first figure and the first
    paragraph.
 4. **The arc.** Choose the arc that makes that move fastest. The arc follows the kind of contribution:
@@ -34,7 +36,9 @@ strongest evidence.
    The arc always closes its loop: the question raised at the start is answered, or left precisely open, at the end.
 
 5. **Claims and gaps.** List each claim of the arc with its evidence. Gaps become the next experiments. Claims the evidence does
-   not support are narrowed.
+   not support are narrowed. Evidence that is true by construction counts for nothing. One example is a correlation between a
+   head's attention to the answer and the answer itself. Such evidence needs a test whose outcome was open, such as an
+   intervention that does not use the answer.
 6. **The novelty check.** Check the claim with checking-novelty and update the novelty map. What prior results already show
    is narrowed out of the claim or reframed, and the story states what is new against them.
 7. **The interest test.** Test the story against the origin with judging-interest. If it is ordinary, look for the reframing

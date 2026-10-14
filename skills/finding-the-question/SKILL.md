@@ -36,13 +36,21 @@ While the user answers, survey the field, using subagents for breadth and the av
 Bring back a short map, and tie each open problem to the curiosity the user has expressed. Before a candidate direction goes
 into the origin, give it a quick novelty check (checking-novelty).
 
+## Not obvious by design
+
+Drop a question whose answer follows from how the experiment is set up. Models trained on the same data share the same errors;
+a larger model trained on the same data contains a smaller one. However carefully measured, such results teach nothing new.
+Before a direction goes into the origin, ask: would someone predict the outcome from the setup alone? If yes, drop it, or
+redesign it so that two outcomes are plausible and each would teach something.
+
 ## The origin
 
 Agree on a short origin statement with the user, and keep it in the project (e.g. `ORIGIN.md`). It gives:
 - the question, in one sentence;
 - why it matters, to the user and to the field, and why now;
 - what a great answer would look like;
-- two or three candidate directions, each with the result that would make it exciting and the result that would kill it.
+- two or three candidate directions, each with the result that would make it exciting and the result that would kill it. Both
+  results must be possible: if the setup already decides the outcome, it is not a direction.
 
 Every later judgment is weighed against the origin (judging-interest), and letting go returns to it (the-drive). Candidate
 questions come from the map; the choice comes from the user. When the work drifts, or after an idea is let go, revisit the
