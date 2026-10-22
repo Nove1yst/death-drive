@@ -60,8 +60,11 @@ before presenting a result as evidence, and before proposing a remedy. When you 
 - **Missing or unused?** Ask whether a failure comes from a missing ability or from an ability that is present but unused.
   Decide with the smallest intervention that could reveal it, with everything else held fixed.
 - **Controlled settings.** Prefer settings where the variable of interest is set directly and the measurement is exact, and
-  track progress with one summary measure.
-- **Breadth.** Test across the systems, scales and conditions that matter, and across more than one kind of task or data. Add
+  track progress with one summary measure. The setting serves the question; it does not replace it. Choose the instance for
+  how well it stands for the phenomenon the field cares about, then make the measurement exact there. When the cleanest
+  instance is not one the field cares about, show that the result carries over before building on it.
+- **Breadth, before depth.** Test across the systems, scales and conditions that matter, and across more than one kind of task
+  or data. That means the phenomenon's other instances, not only other sizes, and before going deeper into one instance. Add
   an independent replication, e.g. a system built from scratch, to see whether the account emerges on its own.
 - **Practice.** Carry the result to a real setting where it can matter in practice.
 

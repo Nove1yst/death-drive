@@ -15,6 +15,7 @@ origin statement (finding-the-question): what the user wants to understand, and 
 
 | Quality | Question | What strong looks like |
 |---|---|---|
+| Relevance | Is it about what the field cares about? | The claim concerns the failure, method or quantity the field uses or tracks, on the instances where the field meets it. A result on a proxy chosen because it is easy to score counts only as far as it carries over to them |
 | Timeliness | Does it answer a question the field's frontier is asking now? | It speaks to what current leading work is focused on (its open debates, and the systems and methods people use now), so readers can act on it today; the paper says why now |
 | Surprise | Does it overturn what the field expects? | Someone else's prior (a cited paper, the user, the goal's author) is stated, then shown wrong by a clear margin. A result the origin already expected is a confirmation, not a surprise |
 | Insight | Does one simple idea explain a lot? | An anomaly, a one-sentence explanation, and what follows from it |
@@ -30,15 +31,18 @@ origin statement (finding-the-question): what the user wants to understand, and 
 
 ## Using it
 
-- **Timeliness, surprise and novelty first.** Score them before the other qualities. A subagent maps what the frontier is
+- **Relevance, timeliness, surprise and novelty first.** Score them before the other qualities. A subagent maps what the frontier is
   working on now; novelty is scored from the novelty check of the claim itself (checking-novelty).
 - **For a proposed direction,** state the one-sentence claim it could yield, the qualities it could reach, and its cost. A
   direction that fails the non-triviality checks (building-evidence, Not trivial) scores no surprise, whatever else it offers.
-- **For a new result,** state which qualities it raised, which are still missing, and the next step for the weakest one.
+- **For a new result,** state which qualities it raised, which are still missing, and the next step for the weakest one. Say
+  whether the claim is still about the field's question or has shrunk to the instance that was easiest to measure.
 - **When work is ordinary,** say so plainly, then reframe it before investing more. Typical reframes:
   - from a failure to a hidden capability;
   - from a description to a mechanism, and then to a consequence;
   - from one case to many;
+  - from a convenient instance back to the field's question: test the finding where the field meets the phenomenon;
+  - from a claim narrowed step by step to a new hypothesis about the big question;
   - from a confound to the finding: when a control shows that a nuisance variable carries the effect, intervene on that
     variable directly;
   - from a property of the instrument to what it reveals about the system it measures.

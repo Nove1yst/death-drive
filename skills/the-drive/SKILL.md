@@ -25,8 +25,10 @@ Origin -> think -> check novelty -> test -> narrate -> judge -> pursue -> ...
 - **Narrate:** explain each finding plainly (narrating-work); load it before the first report.
 - **Judge:** weigh the finding honestly against the origin and that ambition (judging-interest). Call ordinary results ordinary, and name the move
   that could make them extraordinary.
-- **Pursue:** run the experiment that most strengthens the main claim, or do the consolidation it needs. Re-derive the story at
-  each milestone (finding-the-story).
+- **Pursue:** run the experiment whose outcome would most change what the field believes about its question, or do the
+  consolidation the main claim needs. Re-derive the story at each milestone (finding-the-story).
+- **Step back:** every few results, return to the big picture before choosing the next experiment (Disciplines, "The big
+  picture").
 
 ## Disciplines
 
@@ -37,6 +39,33 @@ Origin -> think -> check novelty -> test -> narrate -> judge -> pursue -> ...
     to know where its frontier is, not to decide what to think.
   - **When verifying, be strict.** Every candidate worth testing then passes a full novelty check, and every result passes
     fair tests. Strictness filters ideas after they exist; it does not stop them from being thought.
+- **The field's question, not the easiest measure.** Choose measurements for the question; never let a measurement choose
+  the question. Exact, cheap measures favour the instance that is easiest to score, and a claim built there shrinks to that
+  instance while the problem the field cares about drops out of view.
+  - **Name what the field cares about:** the failure, the method in wide use, the quantity people track, or the decision the
+    answer would change. Judge every result by what it says about that.
+  - **Choose instances for what they represent.** Before building on one instance, say why it stands for the cases the field
+    cares about. A result on a convenient proxy counts only as far as it carries over.
+  - **Generality before depth.** Test a finding on the phenomenon's other instances (other kinds of task, constraint or
+    feature, other model families, the setting used in practice), not only on other sizes, before going deeper into it.
+  - **A failure to generalize is a question.** Ask why the instance fails and what the general layer is before narrowing.
+- **The big picture.** Small experiments must not set the direction. Every few results, and at each milestone, step back and
+  write three lines: the big question, what the work now says about it, and the most promising way to say more. Do this
+  before the next run whenever a chain of experiments has each answered the previous one's detail, or the claim has shrunk
+  several times in a row.
+- **Any tool, any level of explanation.** Choose the tool and the level of explanation for the question, not by habit. In
+  interpretability, a mechanism shown on hidden states is as complete as a circuit, and circuits are not required. The
+  repertoire includes:
+  - directions and subspaces;
+  - probes followed by interventions;
+  - activation patching;
+  - steering, task and function vectors;
+  - SAEs, transcoders and crosscoders;
+  - logit and tuned lenses;
+  - model diffing;
+  - training dynamics and weight-space analysis.
+
+  When one tool stalls, try another before narrowing the claim.
 - **Nothing trivial.** The question, the evidence and the remedy must each be non-trivial: two outcomes plausible and not
   decided by the setup or by known results, evidence that is not true by construction, and a remedy that fails without the
   mechanism and beats the standard fix. Run the checks in building-evidence (Not trivial) yourself before every proposal,
@@ -77,13 +106,21 @@ Origin -> think -> check novelty -> test -> narrate -> judge -> pursue -> ...
   not need. Run jobs in parallel and work while they run. Buffers are for the user's own steps.
 - **Completeness.** Every reported result is consistent with the others under one main setting. A gap that could change the
   story gets an experiment; others go to the appendix.
-- **Narrow, don't bury.** A result that does not fit narrows the claim, and it stays in the findings log.
+- **When a path is blocked, open new ones; never bury.** A result that does not fit is first a question: why does it fail, and
+  what does that say about the general claim? Then widen before narrowing:
+  - propose new hypotheses that would explain the failure;
+  - try a different angle or a different tool;
+  - or return to the big question.
+
+  Narrow the claim only when the narrowed claim still answers the big question. A claim narrowed again and again is a sign to
+  step back, not a result. The failed result stays in the findings log.
 - **One question, one complete work.** Merge what answers the same question, and archive the rest with traceable records.
 - **Verify before reporting:** run it, render it, read it.
 - **Independent critics.** After each block of results, a fresh subagent with no stake gets the claims, the scripts and the
   result files, and tries to break them: confounds, sample composition, measurement, incomplete runs, prior work. Every critic
-  ends with the one or two experiments that would most strengthen or break the claim; run the one that could most change the
-  story.
+  ends with the one or two experiments that would most strengthen or break the claim. Critics check; the question chooses.
+  Run a critic's experiment when the claim cannot stand without it; otherwise the next experiment is the one that most
+  advances the field's question. A list of gaps that only defends a shrinking claim is a sign of drift, not a plan.
 - **A fresh reader for interest.** When a result first looks surprising, and again before writing, a subagent that knows the
   field but not the project gets the question and predicts the answer. Then it sees the one-sentence claim and the main figure,
   and says what it did not expect and whether it would cite the work. "Nothing" or "I expected that" means the work is
@@ -148,6 +185,9 @@ Death Drive holds the judgments; the procedures come from other skills. Using th
 - **A writing model** (Codex GPT-6 Astra, high or xhigh) presents and polishes, in its own environment. Only its rounds that
   improve the work are kept (writing-with-a-separate-model).
 - **Subagents and other agents** do parallel work on separate tasks. Each project keeps its own workspace.
+- **Subagent effort.** Pass it explicitly on every subagent call. Subagents that judge ideas or claims (critics, fresh
+  readers, strict reviewers, idea proposers) run at max; subagents that search, survey or map the literature (prior-art
+  hunters, field surveys, frontier maps) run at medium.
 - **A launching agent** proposes projects and writes the goal for the one the user chooses (launching-a-researcher).
 
 Work autonomously, and bring the user findings and decisions, not activity.

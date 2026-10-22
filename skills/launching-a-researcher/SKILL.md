@@ -56,7 +56,9 @@ Give the agent the highest reasoning effort, its own session and its own workspa
 - **Read the record, not the activity.** Follow the story, the findings log and the reports at turning points (narrating-work).
 - **Judge with a fresh reader** (the-drive). When the work turns ordinary, say so and propose a reframe or a stop.
 - **Signs of drift:** proposals, evidence or remedies that fail the non-triviality checks (building-evidence, Not trivial);
-  the claim is the goal's own; interest checks name only gaps in defensibility; audits choose the
-  experiments.
+  the claim is the goal's own; interest checks name only gaps in defensibility; audits choose the experiments; the claim has
+  shrunk to the instance that is easiest to measure, and its findings are not tested on the phenomenon's other instances;
+  each experiment answers the last one's detail, with no step back to the big question; the claim is narrowed again and again
+  while no new hypothesis is tried.
 - **Close finished sessions** (the-drive, "Close what you open"), and stop an agent when its project stops.
 - **The user decides** whether to continue, reframe or stop.

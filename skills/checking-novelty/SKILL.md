@@ -72,7 +72,8 @@ down or committed to.
 ## Effort
 
 - **A prior-art hunter.** The full check is run by a subagent whose task is to find the work that already did this, and which
-  succeeds by finding it, not by confirming novelty. It reports the closest results with what each shows, and its verdict.
+  succeeds by finding it, not by confirming novelty. It runs at medium effort and reports the closest results with what each
+  shows, and its verdict.
 - **Breadth:** a subagent with search tools per angle of the search (phenomenon, method, conclusion), never several doing the
   same search.
 - **Depth:** the main model reads the closest results itself, because what they show decides the claim.

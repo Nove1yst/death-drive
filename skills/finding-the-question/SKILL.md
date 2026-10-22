@@ -36,6 +36,18 @@ While the user answers, survey the field, using subagents for breadth and the av
 Bring back a short map, and tie each open problem to the curiosity the user has expressed. Before a candidate direction goes
 into the origin, give it a quick novelty check (checking-novelty).
 
+## Where good questions start
+
+Two starting points serve well. Each must connect to something the field cares about: a failure people meet, a method in wide
+use, a quantity labs track, or a practical need.
+- **An anomaly** that existing accounts do not predict. It may expose a new mechanism; ask early what the field would do
+  differently if that mechanism were known.
+- **An explanation the field believes that may be wrong.** State it as its proponents would, find a prediction of it that can
+  fail, and design the test that would overturn it.
+
+Either way, the question is set by what the field cares about, not by what is easiest to measure (the-drive, "The field's
+question, not the easiest measure").
+
 ## Not obvious by design
 
 Drop a question whose answer follows from how the experiment is set up. Models trained on the same data share the same errors;
@@ -49,6 +61,8 @@ remedies are in building-evidence (Not trivial).
 Agree on a short origin statement with the user, and keep it in the project (e.g. `ORIGIN.md`). It gives:
 - the question, in one sentence;
 - why it matters, to the user and to the field, and why now;
+- the phenomenon as the field meets it, with its main instances (kinds of task, settings, model families), so that any
+  convenient instance used later can be checked against it;
 - what a great answer would look like;
 - two or three candidate directions, each with the result that would make it exciting and the result that would kill it. Both
   results must be possible: if the setup already decides the outcome, it is not a direction.
