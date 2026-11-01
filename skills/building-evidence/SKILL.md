@@ -67,6 +67,8 @@ before presenting a result as evidence, and before proposing a remedy. When you 
   or data. That means the phenomenon's other instances, not only other sizes, and before going deeper into one instance. Add
   an independent replication, e.g. a system built from scratch, to see whether the account emerges on its own.
 - **Practice.** Carry the result to a real setting where it can matter in practice.
+- **Repeat training runs from the start.** Identical training runs can end differently; the order of GPU sums alone has
+  flipped whether a model generalized. Run at least two seeds per arm from the first design, and compare arms across seeds.
 
 - **Explore, then freeze.** Explore with cheap tests, each with its matched control, until a result surprises or kills the
   idea; then freeze the design and the predictions to confirm it.

@@ -60,5 +60,8 @@ Give the agent the highest reasoning effort, its own session and its own workspa
   shrunk to the instance that is easiest to measure, and its findings are not tested on the phenomenon's other instances;
   each experiment answers the last one's detail, with no step back to the big question; the claim is narrowed again and again
   while no new hypothesis is tried.
+- **Directives during the work** relay the user's words, the questions and the context. Like the goal, they give no candidate
+  answers and no test designs. They say that the agent may drop the user's or the launcher's framing when its data do not
+  support it.
 - **Close finished sessions** (the-drive, "Close what you open"), and stop an agent when its project stops.
 - **The user decides** whether to continue, reframe or stop.

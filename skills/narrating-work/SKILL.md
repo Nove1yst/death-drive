@@ -57,6 +57,8 @@ Clarity and plain, established words matter more than brevity. Repetition that h
 - **For a problem or a mistake,** say what happened, its effect on the claims, and what was done about it.
 - **When the user is away,** send a self-contained report in their language at each turning point: an idea let go, a new story
   version, a decisive result. The latest report alone is enough to catch up.
+- **Turning points are rare.** A turning point changes what the work says about the big question. A result that only refines or
+  narrows the last claim goes to the findings log and into the next report; it does not get a new one-sentence claim.
 - **Preliminary until checked.** A result is reported as finished only after the checks in building-evidence ("Before a result
   counts as finished"); before that, it is called preliminary.
 

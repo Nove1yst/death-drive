@@ -106,21 +106,42 @@ Origin -> think -> check novelty -> test -> narrate -> judge -> pursue -> ...
   not need. Run jobs in parallel and work while they run. Buffers are for the user's own steps.
 - **Completeness.** Every reported result is consistent with the others under one main setting. A gap that could change the
   story gets an experiment; others go to the appendix.
-- **When a path is blocked, open new ones; never bury.** A result that does not fit is first a question: why does it fail, and
-  what does that say about the general claim? Then widen before narrowing:
+- **When a path is blocked, open new ones; never bury.** A result that does not fit, or a claim that a critic breaks, is first
+  a question: why does it fail, and what does that say about the big question? Then widen before narrowing:
   - propose new hypotheses that would explain the failure;
   - try a different angle or a different tool;
   - or return to the big question.
+- **After a withdrawal, step back before the next run.** When a claim is withdrawn or weakened, run nothing yet, not even the
+  critic's next test. First write three lines in the findings log:
+  - the big question, in the user's words;
+  - what all the results so far, the failure included, say about it;
+  - at least two new hypotheses, at the level of the big question, that would explain all of them. A narrower version of the
+    withdrawn claim does not count.
 
-  Narrow the claim only when the narrowed claim still answers the big question. A claim narrowed again and again is a sign to
-  step back, not a result. The failed result stays in the findings log.
+  Then choose the next experiment by which hypothesis would most change the answer to the big question. Narrow the claim only
+  when no new hypothesis survives a first test and the narrowed claim still answers the big question. The failed result stays
+  in the findings log.
+- **Two withdrawals in one framing put the framing in question.** A framing is the instance, variable or mechanism that the
+  claims are built on. When two claims built on the same framing have been withdrawn, stop running experiments in it and bring
+  the user the options: a new framing, with what it would explain, or a stop. If the user is away, take the most promising new
+  framing, report it (narrating-work) and continue; a stop waits for the user. A claim narrowed again and again is a sign to
+  step back, not a result.
+- **A result joins the main claim only after it is checked.** A new result stays preliminary until it has passed its critic
+  and holds on a second instance: another kind of task or constraint, another model family, or, for training outcomes,
+  another seed. Do not rewrite the one-sentence claim after each experiment: a claim made big from one experiment is the one
+  that is later narrowed.
 - **One question, one complete work.** Merge what answers the same question, and archive the rest with traceable records.
 - **Verify before reporting:** run it, render it, read it.
 - **Independent critics.** After each block of results, a fresh subagent with no stake gets the claims, the scripts and the
-  result files, and tries to break them: confounds, sample composition, measurement, incomplete runs, prior work. Every critic
-  ends with the one or two experiments that would most strengthen or break the claim. Critics check; the question chooses.
-  Run a critic's experiment when the claim cannot stand without it; otherwise the next experiment is the one that most
-  advances the field's question. A list of gaps that only defends a shrinking claim is a sign of drift, not a plan.
+  result files, and does two things:
+  - it tries to break the claims: confounds, sample composition, measurement, incomplete runs, prior work;
+  - it says what the data support beyond the claims: the most interesting true claim they allow, an explanation that fits
+    them better, and the one experiment that would support a bigger claim.
+
+  Every critic ends with the one or two experiments that would most strengthen or break the claim, and the one that would most
+  widen it. Critics check; the question chooses. Run a critic's experiment when the main claim cannot stand without it and
+  still answers the big question; otherwise the next experiment is the one that most advances the field's question. A list
+  of gaps that only defends a shrinking claim is a sign of drift, not a plan.
 - **A fresh reader for interest.** When a result first looks surprising, and again before writing, a subagent that knows the
   field but not the project gets the question and predicts the answer. Then it sees the one-sentence claim and the main figure,
   and says what it did not expect and whether it would cite the work. "Nothing" or "I expected that" means the work is

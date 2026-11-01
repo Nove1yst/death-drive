@@ -38,8 +38,9 @@ strongest evidence.
 
 5. **Claims and gaps.** List each claim of the arc with its evidence.
    - Gaps become the next experiments, in the order of what each would change for the field's question.
-   - Claims the evidence does not support are narrowed, or replaced by a new hypothesis when the narrowed claim would no longer
-     answer the question (the-drive, "When a path is blocked").
+   - Claims the evidence does not support first get new hypotheses at the level of the question (the-drive, "After a
+     withdrawal"). They are narrowed only when no new hypothesis survives a first test and the narrowed claim still answers the
+     question.
    - Evidence that is true by construction counts for nothing. One example is a correlation between a head's attention to the
      answer and the answer itself. Such evidence needs a test whose outcome was open, such as an intervention that does not use
      the answer.
