@@ -20,7 +20,7 @@ origin statement (finding-the-question): what the user wants to understand, and 
 | Surprise | Does it overturn what the field expects? | Someone else's prior (a cited paper, the user, the goal's author) is stated, then shown wrong by a clear margin. A result the origin already expected is a confirmation, not a surprise |
 | Insight | Does one simple idea explain a lot? | An anomaly, a one-sentence explanation, and what follows from it |
 | Closure | Does the work close its loop? | The question it raises is answered by evidence that feeds back. The answer can be an explanation that predicts, an analysis that settles, a method that works, or an open problem stated precisely with the evidence that makes it open. |
-| Size | How large is the effect? | Visible without statistics |
+| Size | How large is the effect and how often does it occur? | The effect matters on the original outcome. A rare failure can qualify when its cost is high |
 | Generality | Where does it hold? | Across the systems, scales and settings that matter, and across more than one kind of task or data |
 | Mechanism | Do we know why? | Causal evidence with controls, and the same account supported by independent methods |
 | Prediction | Does the account predict new cases? | A rule stated in advance and confirmed on unseen cases |
@@ -33,8 +33,10 @@ origin statement (finding-the-question): what the user wants to understand, and 
 
 - **Relevance, timeliness, surprise and novelty first.** Score them before the other qualities. A subagent maps what the frontier is
   working on now; novelty is scored from the novelty check of the claim itself (checking-novelty).
-- **For a proposed direction,** state the one-sentence claim it could yield, the qualities it could reach, and its cost. A
-  direction that fails the non-triviality checks (building-evidence, Not trivial) scores no surprise, whatever else it offers.
+- **For a proposed direction,** state what needs explaining, then the one-sentence claim it could yield, the qualities
+  it could reach and its cost. A construction can establish a possibility. Judge its practical importance by
+  evidence from the setting the theory claims to explain. A direction that fails the non-triviality checks
+  (building-evidence, Not trivial) scores no surprise, whatever else it offers.
 - **For a new result,** state which qualities it raised, which are still missing, and the next step for the weakest one. Say
   whether the claim is still about the field's question or has shrunk to the instance that was easiest to measure.
 - **When work is ordinary,** say so plainly, then reframe it before investing more. Typical reframes:

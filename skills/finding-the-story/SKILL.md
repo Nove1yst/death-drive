@@ -20,8 +20,9 @@ strongest evidence.
    data, same errors), there is no move. The claim is then not a finding. Narrow it to what the setup does not guarantee, or
    drop it. The reader cares about the field's question: if the claim has shrunk to the instance that was easiest to measure,
    the move concerns that instance only. Test the claim where the field meets the phenomenon, or state its scope plainly.
-3. **The lead evidence.** Find the single piece of evidence that moves them most. It leads, as the first figure and the first
-   paragraph.
+3. **The lead evidence.** Lead with the strongest evidence for the claim. For an empirical explanation, show readers
+   what happened, where it was observed and why it matters before introducing the theory. Use the opening paragraph
+   and first figure to make the puzzle clear.
 4. **The arc.** Choose the arc that makes that move fastest. The arc follows the kind of contribution:
 
    | Contribution | Arc |

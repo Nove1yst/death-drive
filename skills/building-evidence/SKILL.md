@@ -57,16 +57,19 @@ before presenting a result as evidence, and before proposing a remedy. When you 
 
 ## Designing experiments
 
+- **Establish the phenomenon first.** Use the baseline, population and outcome that made the question matter. Report
+  how often the effect occurs and what it changes. If you select cases where the theory predicts a large effect,
+  also report how common those cases are in the original population.
 - **Missing or unused?** Ask whether a failure comes from a missing ability or from an ability that is present but unused.
   Decide with the smallest intervention that could reveal it, with everything else held fixed.
-- **Controlled settings.** Prefer settings where the variable of interest is set directly and the measurement is exact, and
-  track progress with one summary measure. The setting serves the question; it does not replace it. Choose the instance for
-  how well it stands for the phenomenon the field cares about, then make the measurement exact there. When the cleanest
-  instance is not one the field cares about, show that the result carries over before building on it.
+- **Isolate the mechanism, then return to the original outcome.** Use a controlled setting to vary the proposed cause
+  directly and measure its effect precisely. Predict where the effect should be strong and weak in fresh cases from the
+  original setting. Test both. For example, a training rule may sometimes favor a worse answer within a batch. To
+  explain a loss of accuracy, check whether that preference persists across batches and whether removing its cause
+  recovers accuracy at matched cost.
 - **Breadth, before depth.** Test across the systems, scales and conditions that matter, and across more than one kind of task
   or data. That means the phenomenon's other instances, not only other sizes, and before going deeper into one instance. Add
   an independent replication, e.g. a system built from scratch, to see whether the account emerges on its own.
-- **Practice.** Carry the result to a real setting where it can matter in practice.
 - **Repeat training runs from the start.** Identical training runs can end differently; the order of GPU sums alone has
   flipped whether a model generalized. Run at least two seeds per arm from the first design, and compare arms across seeds.
 

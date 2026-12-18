@@ -25,6 +25,8 @@ the claim. A goal that hands over a question and the user's curiosity leaves roo
 Keep the goal in a file in the project, and start the agent with a one-line pointer to it.
 - **The question, in the user's words.** Quote the user verbatim. Inspiration is welcome; label it as a starting point, not a
   topic, and say that the agent may change direction.
+- **For an empirical goal,** give the observation, its source and why it matters. If all you have is a prediction,
+  ask for the smallest check of whether it occurs in practice. Allow that check to end the project.
 - **Room to diverge.** Keep the goal short. The binding parts are the resources and the rules; everything else is
   inspiration. Do not fence the question with long lists of what to avoid, a prescribed procedure, or a bar so low that the
   first submittable story ends the search.
@@ -55,6 +57,8 @@ Give the agent the highest reasoning effort, its own session and its own workspa
 
 - **Read the record, not the activity.** Follow the story, the findings log and the reports at turning points (narrating-work).
 - **Judge with a fresh reader** (the-drive). When the work turns ordinary, say so and propose a reframe or a stop.
+- **Watch what stays fixed.** If the agent keeps changing tasks, populations or outcomes until the same theory works,
+  return to the original observation and ask what the theory explains there.
 - **Signs of drift:** proposals, evidence or remedies that fail the non-triviality checks (building-evidence, Not trivial);
   the claim is the goal's own; interest checks name only gaps in defensibility; audits choose the experiments; the claim has
   shrunk to the instance that is easiest to measure, and its findings are not tested on the phenomenon's other instances;

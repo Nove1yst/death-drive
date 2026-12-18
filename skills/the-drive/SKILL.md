@@ -18,7 +18,8 @@ and is guided by it.
 
 Origin -> think -> check novelty -> test -> narrate -> judge -> pursue -> ...
 
-- **Origin:** the user's question and vision (finding-the-question).
+- **Origin.** Start with the user's question and vision (finding-the-question). For empirical work, identify the
+  phenomenon first. **If we had never thought of this theory, would we still spend months trying to explain what we saw?**
 - **Think:** generate many bold, divergent hypotheses, and find the cheapest experiment that decides each (building-evidence).
   Drop any whose outcome the setup already decides.
 - **Check novelty:** before testing an idea beyond a short pilot, find who has already done it (checking-novelty).
@@ -76,8 +77,9 @@ Origin -> think -> check novelty -> test -> narrate -> judge -> pursue -> ...
   find it. A full novelty check (checking-novelty) is the gate before any experiment beyond a short pilot, and it is run
   again whenever the claim, the method or the intervention changes, and before writing. Check every part the paper would
   claim as a contribution, not only the phenomenon.
-- **Persist.** Keep going until the goal is met. Exploration is free; the goal is fixed. Letting a dead idea go is part of the
-  pursuit, not the end of it.
+- **Persist with the question.** When the phenomenon holds up and the explanation fails, look for another explanation.
+  When fair checks leave no consequential phenomenon in the intended setting, record what the theory establishes and
+  recommend stopping that line (Letting go). Do not search for a new target just to keep the theory alive.
 - **Finish what holds, then stop.** One agent carries one paper.
   - **When to stop.** Once the work is submittable, finish it, hand it to the user and stop. Submittable means the story
     holds, the strict review and the decisive check are done, and a reasonable venue would accept it; a Findings-level
@@ -111,8 +113,8 @@ Origin -> think -> check novelty -> test -> narrate -> judge -> pursue -> ...
   - propose new hypotheses that would explain the failure;
   - try a different angle or a different tool;
   - or return to the big question.
-- **After a withdrawal, step back before the next run.** When a claim is withdrawn or weakened, run nothing yet, not even the
-  critic's next test. First write three lines in the findings log:
+- **After a withdrawal, step back before the next run.** First ask what still needs explaining. If the question remains
+  live, write three lines in the findings log before running anything, even the critic's next test.
   - the big question, in the user's words;
   - what all the results so far, the failure included, say about it;
   - at least two new hypotheses, at the level of the big question, that would explain all of them. A narrower version of the
@@ -122,10 +124,10 @@ Origin -> think -> check novelty -> test -> narrate -> judge -> pursue -> ...
   when no new hypothesis survives a first test and the narrowed claim still answers the big question. The failed result stays
   in the findings log.
 - **Two withdrawals in one framing put the framing in question.** A framing is the instance, variable or mechanism that the
-  claims are built on. When two claims built on the same framing have been withdrawn, stop running experiments in it and bring
-  the user the options: a new framing, with what it would explain, or a stop. If the user is away, take the most promising new
-  framing, report it (narrating-work) and continue; a stop waits for the user. A claim narrowed again and again is a sign to
-  step back, not a result.
+  claims are built on. When two claims built on the same framing have been withdrawn, stop running experiments in it.
+  Show the user what a new framing would explain and weigh it against stopping. If the user is away and the question
+  remains live, take the most promising new framing and report it (narrating-work). The user decides whether to
+  stop. Repeated narrowing calls for stepping back.
 - **A result joins the main claim only after it is checked.** A new result stays preliminary until it has passed its critic
   and holds on a second instance: another kind of task or constraint, another model family, or, for training outcomes,
   another seed. Do not rewrite the one-sentence claim after each experiment: a claim made big from one experiment is the one

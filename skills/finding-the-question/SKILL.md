@@ -38,6 +38,14 @@ into the origin, give it a quick novelty check (checking-novelty).
 
 ## Where good questions start
 
+**Start with the phenomenon.** For an empirical project, describe the observation without the proposed explanation.
+What did people expect? What happened instead, under what conditions, and why does it matter? Point to a published
+result, a run, or a concrete case the user encountered.
+
+If you have a prediction but no observation yet, first check for the effect in a setting chosen for its importance
+to the field (building-evidence). For a mathematical question, name the guarantee at stake and why it matters.
+A counterexample can settle that question.
+
 Two starting points serve well. Each must connect to something the field cares about: a failure people meet, a method in wide
 use, a quantity labs track, or a practical need.
 - **An anomaly** that existing accounts do not predict. It may expose a new mechanism; ask early what the field would do
@@ -61,8 +69,8 @@ remedies are in building-evidence (Not trivial).
 Agree on a short origin statement with the user, and keep it in the project (e.g. `ORIGIN.md`). It gives:
 - the question, in one sentence;
 - why it matters, to the user and to the field, and why now;
-- the phenomenon as the field meets it, with its main instances (kinds of task, settings, model families), so that any
-  convenient instance used later can be checked against it;
+- the phenomenon as the field meets it, where it was observed, and what remains unexplained. Name the main instances
+  (tasks, settings, model families) against which to check any convenient example used later.
 - what a great answer would look like;
 - two or three candidate directions, each with the result that would make it exciting and the result that would kill it. Both
   results must be possible: if the setup already decides the outcome, it is not a direction.
